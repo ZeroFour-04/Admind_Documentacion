@@ -2,7 +2,7 @@
 resumen: "Lista de planes de trabajo: cuáles están activos y cuáles ya se ejecutaron, con la historia que cubre cada uno y la nota donde quedó lo vigente."
 tipo: plan
 origen: "reorganización del 2026-09-30; revisada contra el código el 2026-10-11"
-actualizado: 2026-10-30
+actualizado: 2026-11-30
 revisado: 2026-10-30
 ---
 
@@ -10,7 +10,32 @@ revisado: 2026-10-30
 
 Cómo se escribe y se cierra uno: [abrir_y_cerrar_un_plan](../09_Protocolos/abrir_y_cerrar_un_plan.md).
 
+## Serie V2 (2026-11-30)
+
+Quince planes salidos de la auditoría del 2026-11-30, en `activos/V2/`. El orden, las dependencias, el modelo sugerido, lo que no se corre en paralelo y las decisiones recomendadas están en su índice: [V2/README](activos/V2/README.md).
+
+| Plan | Historia | Qué cubre | Estado |
+|---|---|---|---|
+| [V2-00 Bóveda al día](activos/V2/V2-00_Boveda_Al_Dia.md) | — | Mueve a `hechos/` los planes ejecutados y pone al día estado, historias, mapa y notas de módulo | Escrito, sin ejecutar |
+| [V2-01 Barandas](activos/V2/V2-01_Barandas.md) | HU-01, HU-02 | Límite de intentos en el ingreso, correos de cuentas fuera de la petición, registro de errores, credenciales, respaldo, encabezados, tope de archivos, limpieza y ramas. D1 a D7 | Escrito, sin ejecutar |
+| [V2-02 Arreglos visuales](activos/V2/V2-02_Arreglos_Visuales.md) | HU-11, HU-40 | Fondo liso por defecto, cristal quieto, calendario sin huecos, accesibilidad base, textos y lateral agrupado desde datos. D1 a D6 | Escrito, sin ejecutar |
+| [V2-03 Inicio por rol](activos/V2/V2-03_Inicio_Por_Rol.md) | — | `GET /paneles/inicio/` y el bento de cada rol. D1 a D3 | Escrito, sin ejecutar |
+| [V2-04 Listados paginados](activos/V2/V2-04_Listados_Paginados.md) | — | Paginador común para ocho listados y tablas apilables en el celular. D1 a D4 | Escrito, sin ejecutar |
+| [V2-05 Portería en el celular](activos/V2/V2-05_Porteria_Movil.md) | HU-27, HU-28 | Adentro ahora como tarjetas, tipo de documento del visitante y búsqueda por placa. D1 a D3 | Escrito, sin ejecutar |
+| [V2-06 Sesión sin sorpresas](activos/V2/V2-06_Sesion_Sin_Sorpresas.md) | HU-01 | Vencimiento por inactividad con máximo, aviso, volver a la página, borradores y limpieza. D1 a D3 | Escrito, sin ejecutar |
+| [V2-07 Calendario que informa](activos/V2/V2-07_Calendario_Que_Informa.md) | HU-11, HU-13 | `GET /reservas/calendario/` y el estado de cada día en pantalla. D1 a D3 | Escrito, sin ejecutar |
+| [V2-08 Cancelación](activos/V2/V2-08_Cancelacion_HU-17.md) | HU-17 | Cancelar una reserva (residente y Administración). D1 a D5 | Escrito, sin ejecutar |
+| [V2-09 Condiciones del alquiler](activos/V2/V2-09_Condiciones_Del_Alquiler_HU-15.md) | HU-15 | Condiciones congeladas al aprobar y versionadas. D1 a D4 | Escrito, sin ejecutar |
+| [V2-10 Oportunidades y campana](activos/V2/V2-10_Oportunidades_Y_Campana_HU-19_HU-18.md) | HU-19, HU-18 | R9 y la campana en la pantalla. D1 a D4 | Escrito, sin ejecutar |
+| [V2-11 Registro de actividades](activos/V2/V2-11_Registro_De_Actividades_HU-38.md) | HU-38 | Consulta de la auditoría con filtros y paginación. D1 a D4 | Escrito, sin ejecutar |
+| [V2-12 Anulación](activos/V2/V2-12_Anulacion_HU-20.md) | HU-20 | Anular anuncios, visitas, ingresos y vínculos. D1 a D4 | Escrito, sin ejecutar |
+| [V2-13 Prioridad de citas](activos/V2/V2-13_Prioridad_De_Citas_HU-23.md) | HU-23 | Prioridad de las citas y orden de la pestaña Citas. D1 a D3 | Escrito, sin ejecutar |
+| [V2-14 Cambio de horario](activos/V2/V2-14_Cambio_De_Horario_HU-32.md) | HU-32 | Citas afectadas, explicación obligatoria y tres alternativas sin repetir. D1 a D4 | Escrito, sin ejecutar |
+
 ## Activos
+
+> [!WARNING] Verificado el 2026-11-30
+> Los siete planes de esta tabla ya están ejecutados y en `main` de los dos repos (los de estilo y el de «Los escribo yo», con los commits del front del 30-oct). Los mueve a *Hechos* el plan [V2-00](activos/V2/V2-00_Boveda_Al_Dia.md).
 
 | Plan | Historia | Qué cubre | Estado |
 |---|---|---|---|
